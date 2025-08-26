@@ -1,0 +1,2 @@
+python-telegram-bot==21.4
+# telegram.ext is part of the python-telegram-bot library
